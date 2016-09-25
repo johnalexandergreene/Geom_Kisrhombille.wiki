@@ -6,7 +6,7 @@ It is a system of vertices in the plane.<br>
 It is based on a kisrhombille tesselation.<br>
 #### This is a kisrhombille tesselation.
 
-![](kisrhombilletesselation.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/kisrhombilletesselation.png|alt=kisrhombilletesselation]]
 
 A kisrhombille tesselation is a hexagon grid with each hexagon split up into 12 triangles.
 The triangles are like this.
