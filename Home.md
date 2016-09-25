@@ -11,7 +11,7 @@ It is based on a kisrhombille tesselation.<br>
 A kisrhombille tesselation is a hexagon grid with each hexagon split up into 12 triangles.
 The triangles are like this.
 
-![](kistriangle.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/kistriangle.png|alt=kistriangle]]
 
 The lengths of the sides are **1, √3, 2** ( aka *fish, goat and hawk*, respectively ).<br>
 The angles are **π/2, π/3, π/6**.<br>
@@ -21,47 +21,47 @@ The number of connections at each vertex is **4, 6, 12**.
 
 The black dots are the vertices.
 
-![](kiswithhighlightedvertices.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/kiswithhighlightedvertices.png|alt=kiswithhighlightedvertices]]
 
 To address the vertices we first address the hexagons.<br>
 To do that we use a 3-integer address :<br> 
 ** ( ant, bat, cat ) ** <br>
 
-![](hexgridwithcoorsandarrows.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/hexgridwithcoorsandarrows.png|alt=hexgridwithcoorsandarrows]]
 
 In the kisrhombille tesselation each hexagon is like a clock face. 1 center vertex and 12 edge vertices. 13 vertices total. Let's call it a **hexclock**.
 
-![](clock.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/clock.png|alt=clock]]
 
 We address 6 vertices within each hexclock.<br>
 We do it using another integer-address : **dog**.<br>
 We address the vertices in each hexclock in a way that does not interfere with its neighboring hexclocks.
 
-![](kgriddetailedlocaladdresses.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/kgriddetailedlocaladdresses.png|alt=kgriddetailedlocaladdresses]]
 
 Therefor a vertex in the KGrid is addressed : **( ant, bat, cat, dog )**.<br>
 **Ant, bat and cat** are any integer (tho some combinations of integer values are invalid).<br>
 **Dog** is an integer in range [0,5].
 
-![](kisgridcoors.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/kisgridcoors.png|alt=kisgridcoors]]
 
 #### Definition of a KGrid in the plane.
 
 A KGrid is defined with 4 objects.
 
 **ORIGIN** A point on the plane. The location of KVertex(0,0,0,0).<br>
-![](origin.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/origin.png|alt=origin]]
 
 **FORWARD** Aka *north*. A direction. A floating point value in range [0,2π].<br>
-![](forward.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/forward.png|alt=forward]]
 
 **FISH** : The unit interval of the kisrhombille system. The shortest side in our unit triangle. The other sides are of length ** Fish x √3** and **Fish x 2**.
 
-![](kistrianglefish.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/kistrianglefish.png|alt=kistrianglefish]]
 
 **TWIST** : The direction in which we address vertices about the hexclock edge. The direction of positive index. Counterclockwise or clockwise.
 
-![](kis%20twist%20mirror.png)
+[[https://github.com/johnalexandergreene/Geom_Kisrhombille/blob/master/img/kis%20twist%20mirror.png|alt=kis%20twist%20mirror]]
 
 #### Advantages of KGrid geometry.
 
