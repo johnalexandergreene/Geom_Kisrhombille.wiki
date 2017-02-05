@@ -1,8 +1,7 @@
 Welcome to the Geom_Kisrhombille wiki!
 
 # KGrid
-A KGrid is a component of Fleen geometry.<br>
-It is a system of vertices in the plane.<br> 
+A KGrid is a system of vertices in the plane.<br> 
 It is based on a kisrhombille tesselation.<br>
 #### This is a kisrhombille tesselation.
 
