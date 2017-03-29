@@ -1,4 +1,4 @@
-# A Kisrhombille Tessellation Based Geometry and a New Type of Fractal
+# Kisrhombille Tessellation Based Geometry and Forsythia Fractal
 
 A rendering of one instance of one variety of the fractal.
 ![](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/headerdecoration.png)
