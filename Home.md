@@ -1,9 +1,7 @@
 # A Kisrhombille Tessellation Based Geometry and a New Type of Fractal
 
 A rendering of one instance of one variety of the fractal.
-![](pix/headerdecoration.png)
 ![](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/headerdecoration.png)
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 
 
 ---
@@ -11,19 +9,19 @@ A rendering of one instance of one variety of the fractal.
 ## The Kisrhombille Tessellation
 
 This is the kisrhombille tessellation.
-![](pix/kisrhombilletessellation.png)
+![](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/kisrhombilletessellation.png)
 
 It is a hexagon tessellation with each hexagon split into 12 triangles. 
 
 | A hexagon | Split into 12 triangles   |
 | --- | --- |
-| ![](pix/hexunsplitty.png) | ![](pix/hexsplitty.png) |
+| ![](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/hexunsplitty.png) | ![](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/hexsplitty.png) |
 
 This is the triangle.
 
 | Unit Triangle |   |
 |---|---|
-|   **F** length=1<br>**G** length=√3<br>**H** length=2<br>**P4** angle=π/2, connections=4<br>**P6** angle=π/3, connections=6<br>**P12** angle=π/6, connections=12  | ![](pix/unittriangle.png) |
+|   **F** length=1<br>**G** length=√3<br>**H** length=2<br>**P4** angle=π/2, connections=4<br>**P6** angle=π/3, connections=6<br>**P12** angle=π/6, connections=12  | ![](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/unittriangle.png) |
 
 The intervals of **F**, **G** and **H** are referred to as **fish**, **goat** and **hawk**, respectively. 
 **fish** is our unit interval. All the other intervals in this coordinate system derive from it.
@@ -37,29 +35,29 @@ The intervals of **F**, **G** and **H** are referred to as **fish**, **goat** an
 ###Addressing Points
 
 In KGrid we address the points where the corners of the triangles touch. That is to say, where the lines intersect. I.e. the black dots.
-![](pix/kiswithdottedintersections.png)
+![](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/kiswithdottedintersections.png)
 
 We address a point using four integers ([1](TODO)). 
 **(ant,bat,cat,dog)**
 
 The first three integers **(ant,bat,cat)** address a hexagon. 
 
-![hexagons with coors](pix/hexagonswithcoors.png) 
+![hexagons with coors](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/hexagonswithcoors.png) 
 
 The fourth integer **(dog)** addresses a point within a five-sided polygonal figure (the yellow things) based on that hexagon.
-![kis grid with figures and dogs](pix/kisgridfiguresanddogs.png)
+![kis grid with figures and dogs](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/kisgridfiguresanddogs.png)
 
 Put them together and that's our coordinate system. It's discrete.
-![kis grid with coors](pix/kisgridwithcoors.png)
+![kis grid with coors](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/kisgridwithcoors.png)
 
 ###Axes, Directions and the Geometry Building Rule
 
 In KGrid we have 6 axes and 12 directions. 
-![kis grid axes star](pix/gridaxesstar.png)
+![kis grid axes star](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/gridaxesstar.png)
 
 When we define shapes within KGrid we align their sides with the axes. 
 **That's the building rule**. Just as if we were building the shapes out of **unit triangle** shaped tiles (see *The Kisrhombille Tessellation*, above).
-![kis grid axes aligned shapes](pix/gridwithaxesalignedshapes.png)
+![kis grid axes aligned shapes](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/gridwithaxesalignedshapes.png)
 
 ##Object Classes
 
@@ -73,7 +71,7 @@ When we define shapes within KGrid we align their sides with the axes.
     }
 
 3 examples of KPoint
-![example of 3 kpoints](pix/exampleof3kpoints.png) 
+![example of 3 kpoints](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/exampleof3kpoints.png) 
 
 A KPoint is a point in the KGrid.
 **ant**, **bat**, **cat** and **dog** are integers.
@@ -91,7 +89,7 @@ Value for dog is in range \[0,5\].
     
 | 2 examples of KGrid | |
 | --- | --- |
-| ![class kgrid example 1](pix/classkgridexample2.png) | ![class kgrid example 1](pix/classkgridexample3.png) |
+| ![class kgrid example 1](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/classkgridexample2.png) | ![class kgrid example 1](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/classkgridexample3.png) |
     
 A KGrid is an instance of our coordinate system defined in terms of the plane. It shares its name with the geometry system that it implements. 
 **origin** is a 2d point. It specifies the location of KPoint(0,0,0,0).
@@ -106,7 +104,7 @@ A KGrid is an instance of our coordinate system defined in terms of the plane. I
       p1
     }
 
-![class kseg](pix/segs000.png)
+![class kseg](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/segs000.png)
     
 A KSeg is a line segment in a KGrid.
 **p0** and **p1** are KPoints. Two points define a line segment. All line segments in our system align with the axes of the system, *viz* the points of a KSeg are always coaxial. See above for details on axes.
@@ -117,7 +115,7 @@ A KSeg is a line segment in a KGrid.
       points
     }
 
-![class kpolygon](pix/kgridandkpolygons.png)
+![class kpolygon](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/kgridandkpolygons.png)
     
 AKPolygon is a polygon in a KGrid.
 **points** is a list of 3..n KPoints. Each adjacent pair of points defines a KSeg. Thus, as is the case with KSegs, a KPolygon is aligned with the axes of our coordinate system. See above for details on axes.
