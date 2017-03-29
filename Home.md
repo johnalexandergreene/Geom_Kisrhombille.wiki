@@ -2,6 +2,9 @@
 
 A rendering of one instance of one variety of the fractal.
 ![](pix/headerdecoration.png)
+![](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/headerdecoration.png)
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+
 
 ---
 
