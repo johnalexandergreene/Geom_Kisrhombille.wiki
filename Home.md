@@ -139,7 +139,7 @@ Then from that polygon derive the params for a new grid, **grid1**.
 **grid1.fish** is derived from the distance from **p0** to **p1** (dp0p1).  Get **M**, the distance from **p0** to **p1** in terms of **grid0.fish**.
 Then **grid1.fish** = dp0p1 / M.
 
-**grid1.twist** is derived from the chirality of the vertex process. Clockwise chirality means twist=true.
+**grid1.twist** is derived from the chirality of the vertex sequence. Clockwise chirality means twist=true.
 
 Thus we define a new grid, **grid1**.
 ![kgrid within kpolygon](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/gridinpolygoningrid.png)
