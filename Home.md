@@ -32,7 +32,7 @@ The intervals of **F**, **G** and **H** are referred to as **fish**, **goat** an
 
 **KGrid** is a geometry system (TODO game? formal system?...). Within it we build shapes and such. It has a method for addressing points and a rule governing how we build.
 
-###Addressing Points
+### Addressing Points
 
 In KGrid we address the points where the corners of the triangles touch. That is to say, where the lines intersect. I.e. the black dots.
 ![](https://github.com/johnalexandergreene/Geom_Kisrhombille/raw/master/doc/pix/kiswithdottedintersections.png)
