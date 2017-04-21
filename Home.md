@@ -25,8 +25,8 @@ This is the triangle.
 
 The intervals of **F**, **G** and **H** are referred to as **fish**, **goat** and **hawk**, respectively. 
 **fish** is our unit interval. All the other intervals in this coordinate system derive from it.
-**goat** = fish $\times$ √3
-**hawk** = fish $\times$ 2
+**goat** = fish X √3
+**hawk** = fish X 2
 
 ## KGrid : A Kisrhombille Tessellation Based Geometry Building System
 
